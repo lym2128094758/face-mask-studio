@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.spec
+*.blend1
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.zip
+assets/face_landmarker.task
+assets/face_landmarker.task.download

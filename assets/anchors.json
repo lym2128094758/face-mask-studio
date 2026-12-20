@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "image_size": [
+    1024,
+    1024
+  ],
+  "coordinate_system": "normalized top-left pixel coordinates",
+  "mesh_axis": "glTF: +Y up, +Z towards the face viewer",
+  "assets": [
+    {
+      "id": "opera_vermilion",
+      "name": "赤金戏曲",
+      "overlay": "front/opera_vermilion.png",
+      "side_preview": "angle/opera_vermilion.png",
+      "model": "glb/opera_vermilion.glb",
+      "anchors": {
+        "eye_image_left": [
+          0.370423,
+          0.426761
+        ],
+        "eye_image_right": [
+          0.629577,
+          0.426761
+        ],
+        "nose_tip": [
+          0.5,
+          0.525352
+        ],
+        "mouth_center": [
+          0.5,
+          0.691549
+        ]
+      }
+    },
+    {
+      "id": "cyan_exoshell",
+      "name": "青光机械",
+      "overlay": "front/cyan_exoshell.png",
+      "side_preview": "angle/cyan_exoshell.png",
+      "model": "glb/cyan_exoshell.glb",
+      "anchors": {
+        "eye_image_left": [
+          0.370423,
+          0.426761
+        ],
+        "eye_image_right": [
+          0.629577,
+          0.426761
+        ],
+        "nose_tip": [
+          0.5,
+          0.525352
+        ],
+        "mouth_center": [
+          0.5,
+          0.691549
+        ]
+      }
+    },
+    {
+      "id": "ivory_fox",
+      "name": "白瓷灵狐",
+      "overlay": "front/ivory_fox.png",
+      "side_preview": "angle/ivory_fox.png",
+      "model": "glb/ivory_fox.glb",
+      "anchors": {
+        "eye_image_left": [
+          0.370423,
+          0.426761
+        ],
+        "eye_image_right": [
+          0.629577,
+          0.426761
+        ],
+        "nose_tip": [
+          0.5,
+          0.525352
+        ],
+        "mouth_center": [
+          0.5,
+          0.691549
+        ]
+      }
+    },
+    {
+      "id": "imperial_jade",
+      "name": "青玉龙纹",
+      "overlay": "front/imperial_jade.png",
+      "side_preview": "angle/imperial_jade.png",
+      "model": "glb/imperial_jade.glb",
+      "anchors": {
+        "eye_image_left": [
+          0.370423,
+          0.426761
+        ],
+        "eye_image_right": [
+          0.629577,
+          0.426761
+        ],
+        "nose_tip": [
+          0.5,
+          0.525352
+        ],
+        "mouth_center": [
+          0.5,
+          0.691549
+        ]
+      }
+    },
+    {
+      "id": "violet_eclipse",
+      "name": "紫晶月蚀",
+      "overlay": "front/violet_eclipse.png",
+      "side_preview": "angle/violet_eclipse.png",
+      "model": "glb/violet_eclipse.glb",
+      "anchors": {
+        "eye_image_left": [
+          0.370423,
+          0.426761
+        ],
+        "eye_image_right": [
+          0.629577,
+          0.426761
+        ],
+        "nose_tip": [
+          0.5,
+          0.525352
+        ],
+        "mouth_center": [
+          0.5,
+          0.691549
+        ]
+      }
+    },
+    {
+      "id": "milk_frog",
+      "name": "奶蛙",
+      "model": "glb/milk_frog.glb",
+      "anchors": {
+        "eye_image_left": [
+          0.370423,
+          0.426761
+        ],
+        "eye_image_right": [
+          0.629577,
+          0.426761
+        ],
+        "nose_tip": [
+          0.5,
+          0.525352
+        ],
+        "mouth_center": [
+          0.5,
+          0.691549
+        ]
+      }
+    }
+  ]
+}
