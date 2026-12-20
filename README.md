@@ -1,0 +1,50 @@
+# 变脸工作台
+
+变脸工作台是一款 Windows 桌面应用。它用摄像头跟踪面部姿态，在本地渲染可随头部转动的 3D 脸谱。当前版本包含六款 Blender 模型、透明 PNG 特效和 GLB 导入。照片 AI 换脸模块尚待接入。
+
+![变脸工作台界面示意](docs/studio.png)
+
+![奶蛙 3D 头套正面与斜侧面](docs/milk_frog.jpg)
+
+## 运行源码
+
+使用 Windows、Python 3.14 和支持 OpenGL 3.3 的显卡驱动。在仓库根目录打开 PowerShell。
+
+~~~powershell
+python -m venv .venv
+& .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+powershell -NoProfile -ExecutionPolicy Bypass -File .\download_model.ps1
+& .\.venv\Scripts\python.exe .\app.py
+~~~
+
+模型下载脚本从 Google 获取固定版本的 MediaPipe Face Landmarker 并核对 SHA-256。摄像头和素材处理在本地完成。
+
+## 操作
+
+- 选一款脸谱，再开启摄像头。开始时保持正脸，便于校准。
+- 转头默认 28°，点头默认 20°。达到所选角度并回正时切换一张，可在界面拖动滑块调节角度。
+- 短暂丢失面部关键点时，用光流跟随画面中的特征并沿用上一次可靠的 3D 角度。持续侧脸时可能丢失跟踪。
+- 点击素材卡片或按左右箭头可手动切换。F5 开关摄像头，Esc 关闭摄像头。
+
+## 自定义素材
+
+| 格式 | 要求 |
+| --- | --- |
+| PNG | 透明背景，宽高均为 64 至 2048 像素，最大 25 MB。推荐正方形画布，双眼在横向约 36% 和 64%、纵向约 43%，嘴部中心在纵向约 69%。 |
+| GLB 2.0 | 静态三角网格，最多 25 MB。正脸朝 +Z，Y 轴向上。请在导出前应用物体变换并包含顶点法线。支持纯色材质，当前未实现纹理和骨骼动画。 |
+
+原始 Blender 文件位于 [design](design)，用于应用内渲染的 GLB 位于 [assets/glb](assets/glb)。
+
+## 打包
+
+先完成上面的模型下载，再安装 PyInstaller。默认产物位于 dist/FaceMaskStudio，启动时保留可执行文件同级的 _internal 文件夹。
+
+~~~powershell
+& .\.venv\Scripts\Activate.ps1
+python -m pip install pyinstaller
+powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
+~~~
+
+## 技术来源
+
+面部姿态由 [MediaPipe Face Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker) 提供。侧脸短暂丢失时使用 OpenCV 的光流补位。奶蛙配色参考 [Lincoln Park Zoo 的亚马逊奶蛙资料](https://www.lpzoo.org/animals/amazon-milk-frog/)。
