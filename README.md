@@ -12,7 +12,19 @@
 
 ![变脸工作台界面示意](docs/studio.png)
 
-![奶蛙 3D 头套正面与斜侧面](docs/milk_frog.jpg)
+## 六款内置三维脸谱
+
+每款图片均展示 Blender 渲染的正面和斜侧面。
+
+| 赤金戏曲 | 青光机械 | 白瓷灵狐 |
+| :---: | :---: | :---: |
+| [![赤金戏曲正面和斜侧面](docs/masks/opera_vermilion.jpg)](docs/masks/opera_vermilion.jpg) | [![青光机械正面和斜侧面](docs/masks/cyan_exoshell.jpg)](docs/masks/cyan_exoshell.jpg) | [![白瓷灵狐正面和斜侧面](docs/masks/ivory_fox.jpg)](docs/masks/ivory_fox.jpg) |
+
+| 青玉龙纹 | 紫晶月蚀 | 奶蛙 |
+| :---: | :---: | :---: |
+| [![青玉龙纹正面和斜侧面](docs/masks/imperial_jade.jpg)](docs/masks/imperial_jade.jpg) | [![紫晶月蚀正面和斜侧面](docs/masks/violet_eclipse.jpg)](docs/masks/violet_eclipse.jpg) | [![奶蛙正面和斜侧面](docs/masks/milk_frog.jpg)](docs/masks/milk_frog.jpg) |
+
+[查看六款 GLB 模型](assets/glb) · [可编辑的 Blender 文件](design)
 
 ## 运行源码
 
