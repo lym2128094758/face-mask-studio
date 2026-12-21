@@ -1,5 +1,15 @@
 # 变脸工作台
 
+## 老师快速体验
+
+**[下载 Windows 便携版（ZIP）](https://github.com/lym2128094758/face-mask-studio/releases/download/v1.0.0/FaceMaskStudio-Windows.zip)**　·　[观看 63 秒演示](#运行演示)
+
+1. 下载后，**解压整个 ZIP**。
+2. 打开 \`FaceMaskStudio\` 文件夹，双击 **\`FaceMaskStudio.exe\`**。
+3. 点 **「开启摄像头」**，在右侧选 **「奶蛙」** 或其他脸谱。
+
+Windows 64 位可用，无需安装 Python。请保留与 EXE 同目录的 \`_internal\` 文件夹。
+
 变脸工作台是一款 Windows 桌面应用。它用摄像头跟踪面部姿态，在本地渲染可随头部转动的 3D 脸谱。当前版本包含六款 Blender 模型、透明 PNG 特效和 GLB 导入。照片 AI 换脸模块尚待接入。
 
 ## 运行演示
